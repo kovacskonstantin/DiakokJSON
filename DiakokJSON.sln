@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34511.84
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DiakokJSON", "DiakokJSON\DiakokJSON.csproj", "{62E5B079-1BE3-4173-961E-769410B4ABCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{62E5B079-1BE3-4173-961E-769410B4ABCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62E5B079-1BE3-4173-961E-769410B4ABCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62E5B079-1BE3-4173-961E-769410B4ABCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62E5B079-1BE3-4173-961E-769410B4ABCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9A31DC5-95C4-450B-9CCB-06A6A821C11A}
+	EndGlobalSection
+EndGlobal
