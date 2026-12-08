@@ -5,10 +5,15 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:DiakokJSON"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Diakok" Height="450" Width="800">
     <Grid>
         <Grid.ColumnDefinitions>
-            <ColumnDefinition Width=""></ColumnDefinition>
+            <ColumnDefinition Width="200"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
         </Grid.ColumnDefinitions>
+        <StackPanel>
+            <Button Content="JSON File feldolgozása" Margin="5"></Button>
+        </StackPanel>
+        <DataGrid Grid.Column="1"></DataGrid>
     </Grid>
 </Window>
